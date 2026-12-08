@@ -24,6 +24,10 @@
 \usepackage{hyperref} % Allows the use of hyperlinks (due to a known conflict, make sure it is loaded before 'abntex2cite')
 %\usepackage[natbibapa]{apacite} % Use it to enable APA style with natbib
 %\usepackage[alf]{abntex2cite} % Use it to enable ABNT style
+\usepackage[utf8]{inputenc} % Sets the document encoding to UTF8
+\usepackage[T1]{fontenc} % Switch the font encoding to T1, which provides support for the '\dh' command and other special characters
+\usepackage[brazilian, english]{babel} % Sets multilingual support to 'brazilian' and 'english'
+\usepackage{csquotes}
 \usepackage[style=apa]{biblatex} % Use it to enable APA style with BibLaTeX
 %\usepackage[style=chicago-authordate]{biblatex} % Use it to enable Chicago style with BibLaTeX
     \DeclareLanguageMapping{english}{english-apa} % Use it to apply APA-specific language settings for English
@@ -31,8 +35,6 @@
     %\DeclareLanguageMapping{brazilian}{brazilian-apa} % Use it to apply APA-specific language settings for Brazilian Portuguese
     %\DeclareLanguageMapping{brazilian}{brazilian-chicago} % Use it to apply Chicago-specific language settings for Brazilian Portuguese
     \addbibresource{library.bib} % Use it to add the bibliography database for BibLaTeX
-\usepackage[utf8]{inputenc} % Sets the document encoding to UTF8
-\usepackage[brazilian, english]{babel} % Sets multilingual support to 'brazilian' and 'english'
 \usepackage{caption} % Enables better management of captions
 \usepackage{float} % Enables better management of floating objects
 \usepackage{multirow} % Enables the combination of rows and columns in tables
@@ -42,7 +44,6 @@
 \usepackage{tipa} % Enables phonetic symbols (IPA)
 \usepackage{listings} % Enables computer code listing
     \lstset{breaklines=true, breakatwhitespace=true, columns=fullflexible, postbreak=\mbox{\textcolor{lightgray}{$\hookrightarrow$}\space}}
-\usepackage[T1]{fontenc} % Switch the font encoding to T1, which provides support for the '\dh' command and other special characters
 \usepackage{lmodern}
 %\usepackage[scaled]{helvet} % Set Arial-like font (Helvetica)
 \renewcommand{\familydefault}{\sfdefault} % Changes to sans serif typeface
